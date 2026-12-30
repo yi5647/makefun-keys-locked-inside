@@ -18,7 +18,7 @@ MIN_CHARS = 1
 
 
 def main() -> None:
-    if not 1 <= len(ENTRY) <= MAX_CHARS:
+    if not MIN_CHARS <= len(ENTRY) <= MAX_CHARS:
         raise ValueError("entry length out of range")
     if "\n" in ENTRY:
         raise ValueError("entry must be a single line")
