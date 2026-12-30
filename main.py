@@ -14,6 +14,7 @@ ENTRY = (
     "neighbour's mailbox."
 )
 MAX_CHARS = 180  # bounty gate: one sentence, at most 180 chars
+MIN_CHARS = 1
 
 
 def main() -> None:
